@@ -8,7 +8,7 @@ A local dashboard for the **École Polytechnique des Génies (EPG)** team to pre
 
 1. Download the repository ZIP and extract the entire folder.
 2. Open [index.html](index.html) in Chrome. On Windows you can also double-click [OUVRIR_EPG_V10.cmd](OUVRIR_EPG_V10.cmd).
-3. Choose a language. Filter by **Plomberie**, review the Arabic draft and add a fictional note.
+3. Choose a language. Search for `mecanique`, clear filters, select **Plomberie** and review the Arabic draft and add a fictional note.
 4. Save the follow-up, reload the page and check the saved note. Try a CSV report and a JSON backup.
 
 The demo includes 12 fictional entries, one per trade. It works locally without a server, account or package installation. The preview button stays on the page. The public extension contains an empty directory.

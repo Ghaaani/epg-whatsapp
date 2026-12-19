@@ -31,6 +31,7 @@ const words = {
       "Install the included EPG Chrome extension to attempt saving or renaming the actual WhatsApp contact. Check the extension’s result in WhatsApp. The dashboard saves locally; only WhatsApp confirms a real contact save. You must send the message yourself.",
     waHome: "Open WhatsApp Web ↗",
     search: "Search company, number, activity…",
+    resetFilters: "Clear filters",
     allSectors: "All training fields",
     all: "All contacts",
     todo: "Not contacted",
@@ -104,6 +105,7 @@ const words = {
       "Installez l’extension Chrome EPG incluse pour tenter l’enregistrement ou le renommage dans WhatsApp Web. Vérifiez le résultat affiché par l’extension dans WhatsApp. Le tableau enregistre localement ; seul WhatsApp confirme l’enregistrement réel. Envoyez le message vous-même.",
     waHome: "Ouvrir WhatsApp Web ↗",
     search: "Rechercher entreprise, numéro, activité…",
+    resetFilters: "Réinitialiser",
     allSectors: "Toutes les filières",
     all: "Tous les contacts",
     todo: "Non contactés",
@@ -177,6 +179,7 @@ const words = {
       "ثبّت إضافة EPG لمتصفح Chrome لمحاولة حفظ جهة الاتصال أو تعديل اسمها داخل واتساب ويب. تحقق من النتيجة في واتساب. تُحفظ المتابعة محلياً في EPG؛ أما الإرسال فيتم يدوياً.",
     waHome: "فتح WhatsApp Web ↗",
     search: "بحث بالاسم أو الرقم أو النشاط…",
+    resetFilters: "مسح الفلاتر",
     allSectors: "جميع الشعب",
     all: "جميع الجهات",
     todo: "غير مرسلة",
@@ -256,6 +259,9 @@ const filterChoices = [
   ["todo", "todo"],
   ["opened", "opened"],
   ["sent", "sentFilter"],
+  ["positive", "positive"],
+  ["negative", "negative"],
+  ["called", "called"],
   ["mobile", "mobileFilter"],
   ["fixed", "fixedFilter"],
   ["noWA", "noWa"],
@@ -380,16 +386,32 @@ function setLanguage(next) {
   persist();
   renderAll();
 }
+// Normalize a comparison copy only. Original contact names and drafts stay intact.
+function searchKey(value) {
+  return String(value ?? "")
+    .normalize("NFKD")
+    .replace(/[\p{M}ـ]/gu, "")
+    .replace(/[٠-٩۰-۹]/g, (c) => String(c.charCodeAt(0) & 15))
+    .toLowerCase();
+}
 function visible() {
-  const q = search.trim().toLocaleLowerCase();
+  const q = searchKey(search.trim());
+  const digits = /^[+\d\s().-]+$/.test(q) ? q.replace(/\D/g, "") : "";
   return contacts.filter(
     (c) =>
       (!sector || c.sector === sector) &&
       (!q ||
-        [c.name, c.sector, c.phone, c.address, c.contactName, c.activity]
-          .join(" ")
-          .toLocaleLowerCase()
-          .includes(q)) &&
+        searchKey(
+          [
+            c.name,
+            c.sector,
+            c.phone,
+            c.address,
+            c.contactName,
+            c.activity,
+          ].join(" "),
+        ).includes(q) ||
+        (digits && searchKey(c.phone).replace(/\D/g, "").includes(digits))) &&
       (filter === "all" ||
         (filter === "todo" &&
           ![
@@ -398,6 +420,9 @@ function visible() {
             "Réponse négative",
             "Pas de WhatsApp",
           ].includes(statusOf(c).state)) ||
+        (filter === "positive" && statusOf(c).state === "Réponse positive") ||
+        (filter === "negative" && statusOf(c).state === "Réponse négative") ||
+        (filter === "called" && statusOf(c).state === "Appel effectué") ||
         (filter === "opened" && statusOf(c).state === "Lien ouvert") ||
         (filter === "sent" &&
           ["Envoyé (confirmé)", "Réponse positive"].includes(
@@ -497,6 +522,8 @@ function renderAll() {
   $("introText").textContent = t("intro");
   $("limitations").textContent = t("limitations");
   $("waHome").textContent = t("waHome");
+  $("resetFilters").textContent = t("resetFilters");
+  $("resetFilters").disabled = !search && !sector && filter === "all";
   $("search").placeholder = t("search");
   $("search").value = search;
   $("sector").innerHTML =
@@ -537,6 +564,8 @@ function renderAll() {
       ? ' · <span class="phones" dir="ltr">' + esc(schoolPhones) + "</span>"
       : "");
   const arr = visible();
+  if (arr.length && !arr.some((c) => c.id === selected)) selected = arr[0].id;
+  $("panel").hidden = !arr.length;
   $("counter").textContent = arr.length + " " + t("results");
   $("cards").innerHTML =
     arr
@@ -586,7 +615,7 @@ function renderAll() {
         );
       })
       .join("") || '<div class="empty">' + esc(t("notFound")) + "</div>";
-  renderPanel();
+  if (arr.length) renderPanel();
 }
 function renderPanel() {
   const c = contacts.find((c) => c.id === selected) || contacts[0],
@@ -812,6 +841,12 @@ $("search").addEventListener("input", (e) => {
   const el = $("search");
   el.focus();
   el.setSelectionRange(search.length, search.length);
+});
+$("resetFilters").addEventListener("click", () => {
+  search = sector = "";
+  filter = "all";
+  renderAll();
+  $("search").focus();
 });
 $("sector").addEventListener("change", (e) => {
   sector = e.target.value;

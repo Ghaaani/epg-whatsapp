@@ -199,10 +199,9 @@ main {
 }
 .filters {
   display: grid;
-  grid-template-columns: minmax(180px, 2.1fr) minmax(140px, 1.25fr) minmax(
-      135px,
-      1fr
-    );
+  grid-template-columns:
+    minmax(180px, 2.1fr) minmax(140px, 1.25fr) minmax(135px, 1fr)
+    auto;
   gap: 10px;
   margin: 15px 0 8px;
 }
@@ -436,6 +435,22 @@ footer .phones {
   }
   .stats {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+#resetFilters:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.filters > * {
+  min-width: 0;
+}
+.filters > :focus-visible {
+  outline: 3px solid #106c91;
+  outline-offset: 2px;
+}
+@media (min-width: 621px) and (max-width: 850px) {
+  .filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 @media (max-width: 620px) {
