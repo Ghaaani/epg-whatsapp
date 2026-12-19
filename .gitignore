@@ -1,0 +1,30 @@
+# Local directories, old distributions, and contact data
+private/
+local/
+Archive_V9_1/
+*.zip
+*.7z
+*.csv
+*.vcf
+*.xlsx
+*.xls
+*.json
+!EPG_Chrome_Extension/manifest.json
+EPG_WhatsApp*.html
+FILIERES_ET_SOURCES.txt
+*.log
+*.db
+*.sqlite*
+.env*
+*.pem
+*.key
+*.p12
+*.pfx
+# Runtime and editor files
+__pycache__/
+.venv*/
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

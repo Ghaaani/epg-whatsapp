@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>EPG · Stage Outreach · WhatsApp Web</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-top">
+        <div class="brandline">
+          <div class="brand">EPG</div>
+          <div class="brandtxt">
+            École Polytechnique des Génies (EPG)<br />Fès · Morocco
+          </div>
+        </div>
+        <div class="lang-wrap" role="group" aria-label="Interface language">
+          <button type="button" class="lang" data-lang="ar">العربية</button
+          ><button type="button" class="lang" data-lang="en">English</button
+          ><button type="button" class="lang" data-lang="fr">Français</button>
+        </div>
+      </div>
+      <h1 id="pageTitle"></h1>
+      <p id="pageSubtitle"></p>
+    </header>
+    <main>
+      <section class="stats" aria-label="Statistics">
+        <div class="stat">
+          <strong id="statTotal">0</strong><span id="labelTotal"></span>
+        </div>
+        <div class="stat">
+          <strong id="statMobile">0</strong><span id="labelMobile"></span>
+        </div>
+        <div class="stat">
+          <strong id="statFixed">0</strong><span id="labelFixed"></span>
+        </div>
+        <div class="stat">
+          <strong id="statSaved">0</strong><span id="labelSaved"></span>
+        </div>
+        <div class="stat">
+          <strong id="statSent">0</strong><span id="labelSent"></span>
+        </div>
+      </section>
+      <section class="notice">
+        <h2 id="introTitle"></h2>
+        <p id="introText"></p>
+        <p class="important" id="limitations"></p>
+        <div class="top-tools">
+          <a
+            href="https://web.whatsapp.com/"
+            target="_blank"
+            rel="noopener"
+            id="waHome"
+          ></a>
+        </div>
+      </section>
+      <section class="filters">
+        <input id="search" type="search" aria-label="Search" /><select
+          id="sector"
+          aria-label="Filière"
+        ></select
+        ><select id="filter" aria-label="Status"></select>
+      </section>
+      <div class="toolbar">
+        <span id="counter" class="count"></span
+        ><button type="button" class="pale sm" id="export"></button
+        ><button type="button" class="outline sm" id="backup"></button
+        ><button type="button" class="outline sm" id="restoreButton"></button
+        ><input
+          type="file"
+          id="restoreFile"
+          hidden
+          accept=".json,application/json"
+        />
+      </div>
+      <div class="layout">
+        <div class="cards" id="cards"></div>
+        <aside class="panel" id="panel"></aside>
+      </div>
+      <footer id="footer"></footer>
+    </main>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <script src="directory.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
