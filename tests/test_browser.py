@@ -73,6 +73,30 @@ class BrowserTests(unittest.TestCase):
         p.select_option("#sector", "Plomberie")
         self.assertEqual(p.locator(".card").count(), 1)
 
+    def test_follow_up_search_and_reset(self):
+        p = self.page
+        p.fill("#search", "mecanique")
+        self.assertEqual(p.locator(".card").count(), 1)
+        self.assertIn("Démo 02", p.input_value("#message"))
+        p.select_option("#status", "Réponse négative")
+        p.click("#saveFollowUp")
+        p.select_option("#filter", "positive")
+        self.assertFalse(p.is_visible("#panel"))
+        p.select_option("#filter", "negative")
+        self.assertTrue(p.is_visible("#panel"))
+        p.click("#resetFilters")
+        self.assertEqual(p.locator(".card").count(), 12)
+        self.assertTrue(p.is_disabled("#resetFilters"))
+        self.assertEqual(p.input_value("#status"), "Réponse négative")
+
+    def test_phone_search_cross_script(self):
+        p = self.page
+        p.goto((self.private / "index.html").as_uri())
+        p.fill("#search", "+٢١٢ (۶) ٠٠-٠٠")
+        self.assertEqual(p.locator(".card").count(), 1)
+        p.fill("#search", "+٢١٢ (۷)")
+        self.assertEqual(p.locator(".card").count(), 0)
+
     def test_backup_restore_and_csv(self):
         p = self.page
         p.fill("#notes", "=1+1")

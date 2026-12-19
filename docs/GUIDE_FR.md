@@ -21,3 +21,7 @@ Sélectionnez une entreprise et vérifiez le numéro, la filière et le message.
 **Vous gardez la décision d’envoi.** Relisez la conversation et cliquez vous-même sur **Envoyer** dans WhatsApp. Revenez dans le tableau et choisissez le statut correspondant. Enregistrez les notes avant de changer de fiche. Respectez les refus de contact.
 
 Le CSV sert à consulter le suivi. La sauvegarde JSON sert à le restaurer. Conservez ces deux fichiers en privé. L’[aide détaillée](USER_GUIDE.md) décrit les compteurs et les incidents courants.
+
+## Retrouver une réponse
+
+Tapez `mecanique` pour afficher **Mécanique automobile**. Filtrez par **Réponse positive**, **Réponse négative** ou **Appel effectué**. Les chiffres arabes et latins fonctionnent aussi pour la recherche par téléphone. Vérifiez le nom dans le panneau avant toute action. Cliquez sur **Réinitialiser** pour retrouver toute la liste. Le suivi enregistré reste intact.

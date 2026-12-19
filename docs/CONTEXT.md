@@ -35,3 +35,11 @@ The source directory covered practical work in installation, maintenance, fabric
 | **Total** | **203** | **126** | **91** |
 
 The remaining 77 numbers were classified as landlines. The public edition contains fictional examples and aggregate counts. The original address book, archived records, source spreadsheet, contact-specific drafts and outreach history stay with their operators.
+
+## Finding the right follow-up
+
+A coordinator looking for a placement can narrow the list to one trade, then select **Positive response** to see who is interested. **Negative response** and **Phone call** have their own filters. A blank list hides the previous contact's editor. With results, the panel stays on the chosen contact when possible and otherwise shows the first match. Recheck the name before acting. Save changes to follow-up notes before moving to another contact.
+
+The search compares normalized copies of the text. For example, `mecanique` finds **Mécanique automobile**. A phone query may use Arabic or Latin digits and include spaces or dashes. **Clear filters** restores the full list without touching saved work. The CSV export still covers the whole directory.
+
+[Kelune CRM](https://github.com/devitemsllc/kelune-crm) and [crm-cli](https://github.com/jdanielnd/crm-cli) were useful references for grouping contacts and finding prior interactions. Here the team can use the existing sector and response fields directly, without introducing new tags or a shared service.
