@@ -2,9 +2,11 @@
 
 A local dashboard for the **École Polytechnique des Génies (EPG)** team to prepare internship requests, review one company at a time and track responses. The interface supports العربية, Français and English. The outgoing draft stays in Arabic when you change languages.
 
-**Try the demo** · [User guide](docs/USER_GUIDE.md) · [Guide en français](docs/GUIDE_FR.md) · [Project context](docs/CONTEXT.md) · [Version history](CHANGELOG.md)
+**[Try the demo online](https://ghaaani.github.io/epg-whatsapp/)** · [User guide](docs/USER_GUIDE.md) · [Guide en français](docs/GUIDE_FR.md) · [Project context](docs/CONTEXT.md) · [Version history](CHANGELOG.md)
 
 ## Run the public demo
+
+The demo opens in the browser at [ghaaani.github.io/epg-whatsapp](https://ghaaani.github.io/epg-whatsapp/) with fictional data. To run it from your own copy instead:
 
 1. Download the repository ZIP and extract the entire folder.
 2. Open [index.html](index.html) in Chrome. On Windows you can also double-click [OUVRIR_EPG_V10.cmd](OUVRIR_EPG_V10.cmd).
@@ -39,3 +41,7 @@ Open the new folder’s `index.html`. Follow the [migration steps](docs/USER_GUI
 - [Architecture and storage](docs/ARCHITECTURE.md), [test instructions](CONTRIBUTING.md) and [privacy guidance](SECURITY.md)
 
 The extension is experimental. The test suite uses simulated pages. Check the actual name, phone number and draft in WhatsApp Web before sending. A listed telephone number does not establish WhatsApp availability or willingness to accept interns.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The EPG name belongs to the school and is not covered by the license.
