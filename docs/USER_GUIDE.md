@@ -2,16 +2,16 @@
 
 ## Start with a single company
 
-Choose Arabic, English or French in the header. Search by trade, company, alias, address or telephone number. Filter by mobile or landline when appropriate. A landline can require a call.
+Choose Arabic, English or French in the header. Search by trade, company, alias, address or telephone number. Filter by mobile or landline when appropriate. A landline can require a call. The squares at the top show every company at once: each one fills with its status and fades when a filter leaves it out.
 
-Select the company name to see its proposed V2 alias and Arabic request. Review the trade and recipient. Edits to the draft are saved locally. **Reset Arabic text** restores that company’s initial draft after confirmation.
+Select the company name to see its proposed V2 alias and Arabic request. Review the trade and recipient. Edits to the draft are saved locally. **Reset Arabic text** restores that company’s initial draft, and **Undo** brings your version back. On a phone the list comes first and each company opens on its own screen.
 
 In the private copy, **Save & Send** opens one prepared WhatsApp Web conversation. A successful window opening records the link as opened. If Chrome blocks the window, allow a popup for this local application and try again. The dashboard cannot confirm a delivery.
 
 1. Compare the displayed number with the intended company.
 2. If you use the optional extension, inspect the name and its status banner.
 3. Read the draft in the conversation. Only press **Send** if the recipient and message are correct.
-4. Return to the dashboard, select the appropriate status and click **Save follow-up**. Save notes before switching companies or filters.
+4. Return to the dashboard, select the appropriate status and click **Save follow-up**, or **Save and next** to open the following company. A note you have not saved stays in place when you switch companies or filters, marked **Not saved yet**, but it is lost if you close the page.
 
 ## Understand the counters
 

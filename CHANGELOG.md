@@ -19,3 +19,11 @@ This is a reconstructed history from the packaged releases. The initial Git snap
 ## Public edition of V10
 
 The dashboard is split into readable HTML, CSS, application code and sample data. The public sample has no routable contacts. A private builder reconstructs the original directory and extension mapping. Dynamic counters follow the loaded data. Separate demo storage and backup checks reduce accidental mixing. The CSV export uses the V10 filename and quotes formula-like values. Automated checks cover the dashboard, local import and simulated contact forms.
+
+## December 2026 screen
+
+- One line per company and one square per company that fills with its status.
+- The draft is shown as the message bubble the company would receive. Resetting it can be undone.
+- Status and save stay in reach. **Save and next** opens the following company, and an unsaved note survives a change of company or filter.
+- On a phone the list comes first and each company opens on its own screen.
+- Optional sound, off by default. Storage keys, backups, statuses and the extension are unchanged.

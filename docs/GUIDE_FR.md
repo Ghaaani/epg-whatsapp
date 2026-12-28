@@ -18,7 +18,7 @@ Extrayez le dossier complet. Ouvrez `index.html` puis choisissez **Français**. 
 
 Sélectionnez une entreprise et vérifiez le numéro, la filière et le message. **Enregistrer et envoyer** ouvre une conversation préremplie. L’extension peut enregistrer un nom dans WhatsApp. Elle doit conserver les noms existants sans la mention V2. Si elle affiche une alerte, vérifiez la fiche à la main.
 
-**Vous gardez la décision d’envoi.** Relisez la conversation et cliquez vous-même sur **Envoyer** dans WhatsApp. Revenez dans le tableau et choisissez le statut correspondant. Enregistrez les notes avant de changer de fiche. Respectez les refus de contact.
+**Vous gardez la décision d’envoi.** Relisez la conversation et cliquez vous-même sur **Envoyer** dans WhatsApp. Revenez dans le tableau et choisissez le statut correspondant. **Enregistrer, puis suivant** passe à l’entreprise suivante. Une note non enregistrée reste en place quand vous changez de fiche, avec la mention **Pas encore enregistré**, mais elle est perdue si vous fermez la page. Respectez les refus de contact.
 
 Le CSV sert à consulter le suivi. La sauvegarde JSON sert à le restaurer. Conservez ces deux fichiers en privé. L’[aide détaillée](USER_GUIDE.md) décrit les compteurs et les incidents courants.
 

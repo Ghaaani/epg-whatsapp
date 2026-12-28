@@ -24,7 +24,8 @@ flowchart TD
 
 | File | Responsibility |
 | --- | --- |
-| [index.html](../index.html) and [styles.css](../styles.css) | Structure, language selection, filters, cards, preview and narrow-screen layout. |
+| [index.html](../index.html) and [styles.css](../styles.css) | Structure, language selection, filters, company list, message preview and narrow-screen layout. |
+| [fonts](../fonts) | The Cairo typeface for Arabic and Latin text, copied into a private build. |
 | [directory.js](../directory.js) | Demo entries and the mode flag. A private build generates its own copy. |
 | [app.js](../app.js) | Localization, RTL text, editing, status, contact links, browser storage and exports. |
 | [build_private.py](../tools/build_private.py) | Reads one JSON array without executing the supplied HTML. Validates identities and writes a new folder outside the project. |
