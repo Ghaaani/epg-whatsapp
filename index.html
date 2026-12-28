@@ -3,84 +3,107 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>EPG · Stage Outreach · WhatsApp Web</title>
+    <title>EPG, internship requests in Fès</title>
+    <meta
+      name="description"
+      content="Prepare one internship request per company, read it, open it in WhatsApp Web and keep track of the answers. Arabic, French and English."
+    />
+    <meta name="theme-color" content="#0b2440" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b2440'/%3E%3Cpath d='m5 17 5 5L20 10M14 20l2 2 11-12' fill='none' stroke='%23ff8c24' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
+    <a class="skip" href="#search" id="skip"></a>
     <header>
-      <div class="header-top">
-        <div class="brandline">
-          <div class="brand">EPG</div>
-          <div class="brandtxt">
-            École Polytechnique des Génies (EPG)<br />Fès · Morocco
-          </div>
+      <div class="bar">
+        <div class="brand">EPG</div>
+        <div class="brandtxt" lang="fr" dir="ltr">
+          École Polytechnique des Génies, Fès
         </div>
         <div class="lang-wrap" role="group" aria-label="Interface language">
-          <button type="button" class="lang" data-lang="ar">العربية</button
-          ><button type="button" class="lang" data-lang="en">English</button
-          ><button type="button" class="lang" data-lang="fr">Français</button>
+          <button type="button" class="lang" data-lang="ar" lang="ar">
+            العربية
+          </button>
+          <button type="button" class="lang" data-lang="fr" lang="fr">
+            Français
+          </button>
+          <button type="button" class="lang" data-lang="en" lang="en">
+            English
+          </button>
         </div>
       </div>
       <h1 id="pageTitle"></h1>
       <p id="pageSubtitle"></p>
-    </header>
-    <main>
+      <div class="wall" id="wall" role="img"></div>
       <section class="stats" aria-label="Statistics">
         <div class="stat">
-          <strong id="statTotal">0</strong><span id="labelTotal"></span>
+          <strong id="statTotal">0</strong> <span id="labelTotal"></span>
         </div>
         <div class="stat">
-          <strong id="statMobile">0</strong><span id="labelMobile"></span>
+          <strong id="statMobile">0</strong> <span id="labelMobile"></span>
         </div>
         <div class="stat">
-          <strong id="statFixed">0</strong><span id="labelFixed"></span>
+          <strong id="statFixed">0</strong> <span id="labelFixed"></span>
         </div>
         <div class="stat">
-          <strong id="statSaved">0</strong><span id="labelSaved"></span>
+          <strong id="statSaved">0</strong> <span id="labelSaved"></span>
         </div>
         <div class="stat">
-          <strong id="statSent">0</strong><span id="labelSent"></span>
+          <strong id="statSent">0</strong> <span id="labelSent"></span>
         </div>
       </section>
-      <section class="notice">
-        <h2 id="introTitle"></h2>
-        <p id="introText"></p>
-        <p class="important" id="limitations"></p>
-        <div class="top-tools">
-          <a
-            href="https://web.whatsapp.com/"
-            target="_blank"
-            rel="noopener"
-            id="waHome"
-          ></a>
+    </header>
+    <main>
+      <div class="list">
+        <details class="notice" id="notice">
+          <summary id="introTitle"></summary>
+          <p id="introText"></p>
+          <p id="limitations"></p>
+        </details>
+        <a
+          href="https://web.whatsapp.com/"
+          target="_blank"
+          rel="noopener"
+          id="waHome"
+        ></a>
+        <section class="filters">
+          <input id="search" type="search" aria-label="Search" />
+          <select id="sector" aria-label="Filière"></select>
+          <select id="filter" aria-label="Status"></select>
+        </section>
+        <div class="toolbar">
+          <span id="counter" role="status" class="count"></span>
+          <button type="button" class="quiet" id="resetFilters"></button>
+          <button
+            type="button"
+            class="quiet"
+            id="files"
+            aria-expanded="false"
+            aria-controls="fileTools"
+          ></button>
+          <span class="file-tools" id="fileTools">
+            <button type="button" class="quiet" id="export"></button>
+            <button type="button" class="quiet" id="backup"></button>
+            <button type="button" class="quiet" id="restoreButton"></button>
+          </span>
+          <input
+            type="file"
+            id="restoreFile"
+            hidden
+            accept=".json,application/json"
+          />
         </div>
-      </section>
-      <section class="filters">
-        <input id="search" type="search" aria-label="Search" /><select
-          id="sector"
-          aria-label="Filière"
-        ></select
-        ><select id="filter" aria-label="Status"></select>
-        <button type="button" class="pale" id="resetFilters"></button>
-      </section>
-      <div class="toolbar">
-        <span id="counter" role="status" class="count"></span
-        ><button type="button" class="pale sm" id="export"></button
-        ><button type="button" class="outline sm" id="backup"></button
-        ><button type="button" class="outline sm" id="restoreButton"></button
-        ><input
-          type="file"
-          id="restoreFile"
-          hidden
-          accept=".json,application/json"
-        />
-      </div>
-      <div class="layout">
         <div class="cards" id="cards"></div>
-        <aside class="panel" id="panel"></aside>
       </div>
-      <footer id="footer"></footer>
+      <aside class="panel" id="panel" tabindex="-1"></aside>
     </main>
+    <footer>
+      <div id="footer"></div>
+      <button type="button" class="quiet" id="sound"></button>
+    </footer>
     <div id="toast" role="status" aria-live="polite"></div>
     <script src="directory.js"></script>
     <script src="app.js"></script>

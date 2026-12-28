@@ -91,6 +91,7 @@ def build(records: list[dict], destination: Path) -> Path:
         for filename in ("index.html", "styles.css", "app.js", "OUVRIR_EPG_V10.cmd",
                          f"{EXT}/contact-saver.js", f"{EXT}/manifest.json"):
             shutil.copyfile(ROOT / filename, out / filename)
+        shutil.copytree(ROOT / "fonts", out / "fonts")
         (out / "directory.js").write_text(
             "const EPG_DIRECTORY = " + json.dumps(directory) + ";\n", encoding="utf-8")
         (out / EXT / "contacts.js").write_text(

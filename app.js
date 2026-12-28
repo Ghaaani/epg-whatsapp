@@ -16,20 +16,20 @@ const esc = (s) =>
   );
 const words = {
   en: {
-    title: "Stage outreach · Fès",
+    title: "Internship requests in Fès",
     subtitle:
-      "{count} workshops, companies and organizations · Arabic stage request · WhatsApp Web confirmation",
-    total: "Organizations",
-    mobile: "Mobile numbers",
-    fixed: "Landlines",
-    saved: "Saved in EPG directory",
-    sent: "Marked as sent",
+      "{count} workshops, companies and organizations. One Arabic message each, which you read before it goes.",
+    total: "organizations",
+    mobile: "mobile numbers",
+    fixed: "landlines",
+    saved: "saved in the EPG directory",
+    sent: "marked as sent",
     introTitle: "One action per company",
     intro:
       "Click “Save & Send”. The company name and number are saved in this local EPG dashboard, and WhatsApp Web opens with its Arabic message already prepared for review.",
     limitations:
       "Install the included EPG Chrome extension to attempt saving or renaming the actual WhatsApp contact. Check the extension’s result in WhatsApp. The dashboard saves locally; only WhatsApp confirms a real contact save. You must send the message yourself.",
-    waHome: "Open WhatsApp Web ↗",
+    waHome: "Open WhatsApp Web",
     search: "Search company, number, activity…",
     resetFilters: "Clear filters",
     allSectors: "All training fields",
@@ -45,7 +45,7 @@ const words = {
     backup: "Download backup",
     restore: "Restore backup",
     results: "companies shown",
-    send: "Save & Send ↗",
+    send: "Save & Send",
     notContacted: "Not contacted",
     chatOpened: "Chat opened",
     sentState: "Sent (confirmed)",
@@ -55,7 +55,7 @@ const words = {
     called: "Phone call",
     epgSaved: "Saved in EPG dashboard",
     epgNotSaved: "Not yet saved locally",
-    fixedCaution: "Landline — WhatsApp not guaranteed",
+    fixedCaution: "Landline, so WhatsApp is not guaranteed",
     contactName: "Name to use in WhatsApp",
     copyName: "Copy contact name",
     nameCopied: "Contact name copied",
@@ -81,29 +81,28 @@ const words = {
     toastCopyError: "Copy failed. Please select the text manually.",
     toastBackup: "Backup restored",
     toastInvalid: "Could not read the backup.",
-    confirmReset: "Restore the original Arabic message for this company?",
     confirmRestore: "Replace tracking data with the selected backup?",
     footer:
-      "Data gathered for EPG stage outreach in Fès · Contact numbers and WhatsApp availability should be verified · Respect requests not to receive further messages.",
+      "Data gathered for EPG internship requests in Fès. Check each number and whether it uses WhatsApp. Respect requests not to be contacted again.",
     select: "Select company",
     notePhone: "Phone number",
-    sourceLabel: "Source ↗",
+    sourceLabel: "Source",
   },
   fr: {
-    title: "Prospection des stages · Fès",
+    title: "Demandes de stage à Fès",
     subtitle:
-      "{count} ateliers, entreprises et organismes · Demande de stage en arabe · Confirmation via WhatsApp Web",
-    total: "Établissements",
-    mobile: "Numéros mobiles",
-    fixed: "Lignes fixes",
-    saved: "Enregistrés dans le répertoire EPG",
-    sent: "Marqués comme envoyés",
+      "{count} ateliers, entreprises et organismes. Un message en arabe pour chacun, relu avant l’envoi.",
+    total: "établissements",
+    mobile: "numéros mobiles",
+    fixed: "lignes fixes",
+    saved: "enregistrés dans le répertoire EPG",
+    sent: "marqués comme envoyés",
     introTitle: "Une action par établissement",
     intro:
       "Cliquez sur « Enregistrer et envoyer ». Le nom et le numéro sont enregistrés dans le tableau EPG local, et WhatsApp Web s’ouvre avec le message arabe prérempli à vérifier.",
     limitations:
       "Installez l’extension Chrome EPG incluse pour tenter l’enregistrement ou le renommage dans WhatsApp Web. Vérifiez le résultat affiché par l’extension dans WhatsApp. Le tableau enregistre localement ; seul WhatsApp confirme l’enregistrement réel. Envoyez le message vous-même.",
-    waHome: "Ouvrir WhatsApp Web ↗",
+    waHome: "Ouvrir WhatsApp Web",
     search: "Rechercher entreprise, numéro, activité…",
     resetFilters: "Réinitialiser",
     allSectors: "Toutes les filières",
@@ -119,7 +118,7 @@ const words = {
     backup: "Télécharger la sauvegarde",
     restore: "Restaurer une sauvegarde",
     results: "établissements affichés",
-    send: "Enregistrer et envoyer ↗",
+    send: "Enregistrer et envoyer",
     notContacted: "Non contacté",
     chatOpened: "Conversation ouverte",
     sentState: "Envoyé (confirmé)",
@@ -129,7 +128,7 @@ const words = {
     called: "Appel effectué",
     epgSaved: "Enregistré dans EPG",
     epgNotSaved: "Non enregistré localement",
-    fixedCaution: "Ligne fixe — WhatsApp non garanti",
+    fixedCaution: "Ligne fixe, WhatsApp non garanti",
     contactName: "Nom à utiliser dans WhatsApp",
     copyName: "Copier le nom du contact",
     nameCopied: "Nom du contact copié",
@@ -155,18 +154,17 @@ const words = {
     toastCopyError: "Copie impossible : sélectionnez le texte.",
     toastBackup: "Sauvegarde restaurée",
     toastInvalid: "Sauvegarde illisible.",
-    confirmReset: "Rétablir le message arabe initial pour cet établissement ?",
     confirmRestore: "Remplacer le suivi actuel par la sauvegarde ?",
     footer:
-      "Données collectées pour les démarches de stage EPG à Fès · Vérifiez les numéros et WhatsApp · Respectez les refus de contact.",
+      "Données collectées pour les démarches de stage EPG à Fès. Vérifiez les numéros et WhatsApp. Respectez les refus de contact.",
     select: "Sélectionner",
     notePhone: "Numéro de téléphone",
-    sourceLabel: "Source ↗",
+    sourceLabel: "Source",
   },
   ar: {
-    title: "طلبات التدريب · فاس",
+    title: "طلبات التدريب بفاس",
     subtitle:
-      "{count} ورشة وشركة ومؤسسة · طلب التدريب بالعربية · التأكيد عبر WhatsApp Web",
+      "{count} ورشة وشركة ومؤسسة. رسالة عربية لكل واحدة، تراجعها قبل إرسالها.",
     total: "شركة ومؤسسة",
     mobile: "أرقام محمولة",
     fixed: "أرقام ثابتة",
@@ -177,7 +175,7 @@ const words = {
       "اضغط «حفظ وإرسال». سيتم حفظ اسم المؤسسة ورقمها في لوحة EPG على هذا المتصفح، ثم فتح WhatsApp Web بالرسالة العربية الجاهزة للمراجعة.",
     limitations:
       "ثبّت إضافة EPG لمتصفح Chrome لمحاولة حفظ جهة الاتصال أو تعديل اسمها داخل واتساب ويب. تحقق من النتيجة في واتساب. تُحفظ المتابعة محلياً في EPG؛ أما الإرسال فيتم يدوياً.",
-    waHome: "فتح WhatsApp Web ↗",
+    waHome: "فتح WhatsApp Web",
     search: "بحث بالاسم أو الرقم أو النشاط…",
     resetFilters: "مسح الفلاتر",
     allSectors: "جميع الشعب",
@@ -193,7 +191,7 @@ const words = {
     backup: "نسخة احتياطية",
     restore: "استرجاع نسخة",
     results: "جهة معروضة",
-    send: "حفظ وإرسال ↗",
+    send: "حفظ وإرسال",
     notContacted: "لم تُرسل",
     chatOpened: "فُتحت المحادثة",
     sentState: "تم الإرسال (مؤكد)",
@@ -203,7 +201,7 @@ const words = {
     called: "اتصال هاتفي",
     epgSaved: "محفوظة في دليل EPG",
     epgNotSaved: "غير محفوظة محلياً",
-    fixedCaution: "رقم ثابت — واتساب غير مؤكد",
+    fixedCaution: "رقم ثابت، واتساب غير مؤكد",
     contactName: "الاسم المقترح لحفظه في واتساب",
     copyName: "نسخ اسم جهة الاتصال",
     nameCopied: "تم نسخ اسم جهة الاتصال",
@@ -227,15 +225,53 @@ const words = {
     toastCopyError: "تعذر النسخ؛ حدد النص يدوياً.",
     toastBackup: "تم استرجاع النسخة",
     toastInvalid: "تعذر قراءة النسخة الاحتياطية.",
-    confirmReset: "استرجاع الرسالة العربية الأصلية لهذه المؤسسة؟",
     confirmRestore: "هل تريد استبدال بيانات المتابعة الحالية بالنسخة؟",
     footer:
-      "لائحة أولية للتواصل حول تدريب طلبة EPG بفاس · يجب تأكيد الأرقام ووجود WhatsApp · يُرجى احترام رغبة الجهات التي ترفض التواصل.",
+      "لائحة أولية للتواصل حول تدريب طلبة EPG بفاس. يجب تأكيد الأرقام ووجود WhatsApp. يُرجى احترام رغبة الجهات التي ترفض التواصل.",
     select: "اختيار مؤسسة",
     notePhone: "رقم الهاتف",
-    sourceLabel: "المصدر ↗",
+    sourceLabel: "المصدر",
   },
 };
+Object.assign(words.en, {
+  undo: "Undo",
+  resetDone: "Original message restored",
+  landline: "Landline",
+  files: "Files",
+  saveNext: "Save and next",
+  unsaved: "Not saved yet",
+  back: "List",
+  skip: "Skip to the search",
+  soundOn: "Sound on",
+  soundOff: "Sound off",
+  wall: "{sent} of {count} marked as sent. One square per company, in the order of the list.",
+});
+Object.assign(words.fr, {
+  undo: "Annuler",
+  resetDone: "Message initial rétabli",
+  landline: "Ligne fixe",
+  files: "Fichiers",
+  saveNext: "Enregistrer, puis suivant",
+  unsaved: "Pas encore enregistré",
+  back: "Liste",
+  skip: "Aller à la recherche",
+  soundOn: "Son activé",
+  soundOff: "Son coupé",
+  wall: "{sent} sur {count} marqués comme envoyés. Un carré par établissement, dans l’ordre de la liste.",
+});
+Object.assign(words.ar, {
+  undo: "تراجع",
+  resetDone: "تم استرجاع النص الأصلي",
+  landline: "رقم ثابت",
+  files: "ملفات",
+  saveNext: "حفظ ثم التالي",
+  unsaved: "لم يُحفظ بعد",
+  back: "اللائحة",
+  skip: "الانتقال إلى البحث",
+  soundOn: "الصوت مفعّل",
+  soundOff: "الصوت متوقف",
+  wall: "{sent} من {count} مؤكدة الإرسال. مربع لكل مؤسسة بترتيب اللائحة.",
+});
 const statusCodes = [
   "À contacter",
   "Lien ouvert",
@@ -267,6 +303,37 @@ const filterChoices = [
   ["noWA", "noWa"],
   ["saved", "savedFilter"],
 ];
+const shapes = {
+  "À contacter": ["none", '<circle cx="13" cy="13" r="5.5"/>'],
+  "Lien ouvert": ["opened", '<path d="m6 14 4.5 4.5L20 8"/>'],
+  "Envoyé (confirmé)": [
+    "sent",
+    '<path d="m2 14 4.5 4.5L16 8"/><path d="m11.5 17 1.5 1.5L23 8"/>',
+  ],
+  "Pas de WhatsApp": [
+    "no",
+    '<circle cx="13" cy="13" r="8"/><path d="m7.5 18.5 11-11"/>',
+  ],
+  "Réponse positive": [
+    "yes",
+    '<path d="M4 7.5h18v11.5h-9l-5 4v-4H4z"/><path d="m9 13 3 2.8 5-5.300"/>',
+  ],
+  "Réponse négative": [
+    "no",
+    '<path d="M4 7.5h18v11.5h-9l-5 4v-4H4z"/><path d="M10 13.300h6"/>',
+  ],
+  "Appel effectué": [
+    "called",
+    '<path d="M8.5 4.5 6 6c-.8 6.5 6.5 14.5 13.5 14.5l2-3-4.5-3-2 1.800c-2-.8-4-3-4.700-5L12 9z"/>',
+  ],
+};
+const plane =
+  '<svg class="plane" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3.5 4.5 21 12 3.5 19.5 6 12z"/><path d="M6 12h8"/></svg>';
+const kind = (code) => (shapes[code] || shapes["À contacter"])[0];
+function mark(code, landed) {
+  const [name, path] = shapes[code] || shapes["À contacter"];
+  return `<svg class="mark ${name}${landed ? " landed" : ""}" viewBox="0 0 26 26" aria-hidden="true">${path}</svg>`;
+}
 function readJSON(key) {
   try {
     return JSON.parse(localStorage.getItem(key) || "{}") || {};
@@ -289,6 +356,14 @@ let search = "",
   sector = "",
   filter = "all";
 let toastTimer;
+// Follow-up typed but not saved, so that a search or another company never erases it.
+const pending = {};
+let justSaved = 0,
+  listScroll = 0,
+  sound = false;
+const narrow = window.matchMedia
+  ? matchMedia("(max-width: 860px)")
+  : { matches: false };
 const demoText = {
   ar: {
     introTitle: "نسخة تجريبية ببيانات خيالية",
@@ -373,12 +448,25 @@ function fixSchoolPhones(msg) {
 function messageOf(c) {
   return fixSchoolPhones(drafts[c.id] ?? c.message);
 }
-function toast(msg) {
+function toast(msg, undo) {
   let el = $("toast");
   el.textContent = msg;
+  if (undo) {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.textContent = t("undo");
+    b.onclick = () => {
+      el.classList.remove("show");
+      undo();
+    };
+    el.append(b);
+  }
   el.classList.add("show");
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => el.classList.remove("show"), 4600);
+  toastTimer = setTimeout(
+    () => el.classList.remove("show"),
+    undo ? 8000 : 4600,
+  );
 }
 function setLanguage(next) {
   if (!words[next]) return;
@@ -438,7 +526,8 @@ function openedMessage(c) {
   if (demo) {
     selected = c.id;
     renderAll();
-    $("message").focus();
+    openPanel();
+    if (!narrow.matches) $("message").focus();
     return;
   }
   if (!/^212[567]\d{8}$/.test(c.digits)) return;
@@ -492,196 +581,207 @@ function openedMessage(c) {
   renderAll();
   toast(t("toastOpened"));
 }
+// Two short clicks, like the ticks landing. Off until the person turns it on.
+let audio;
+function clicks(count) {
+  if (!sound) return;
+  try {
+    audio ??= new AudioContext();
+    for (let i = 0; i < count; i++) {
+      const at = audio.currentTime + 0.05 + i * 0.13,
+        osc = audio.createOscillator(),
+        gain = audio.createGain();
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(i ? 1320 : 990, at);
+      gain.gain.setValueAtTime(0.0001, at);
+      gain.gain.exponentialRampToValueAtTime(0.16, at + 0.006);
+      gain.gain.exponentialRampToValueAtTime(0.0001, at + 0.1);
+      osc.connect(gain).connect(audio.destination);
+      osc.start(at);
+      osc.stop(at + 0.12);
+    }
+  } catch (e) {}
+}
+// On a phone the company opens on its own screen, and the phone's back button returns to the list.
+function openPanel() {
+  if (!narrow.matches || document.body.classList.contains("reading")) return;
+  listScroll = scrollY;
+  document.body.classList.add("reading");
+  history.pushState({ reading: true }, "");
+  scrollTo(0, 0);
+  $("panel").focus({ preventScroll: true });
+}
+function choose(id) {
+  selected = id;
+  renderAll();
+  openPanel();
+  if (!narrow.matches) {
+    const row = document.querySelector(`[data-select="${id}"]`);
+    row?.focus({ preventScroll: true });
+    row?.closest(".card").scrollIntoView?.({ block: "nearest" });
+  }
+}
+function fill(id, choices, current) {
+  $(id).innerHTML = choices
+    .map(
+      ([value, label]) =>
+        `<option value="${esc(value)}"${value === current ? " selected" : ""}>${esc(label)}</option>`,
+    )
+    .join("");
+}
 function renderAll() {
+  const count = (test) => contacts.filter(test).length;
+  const arr = visible();
+  const sent = count((c) =>
+    ["Envoyé (confirmé)", "Réponse positive"].includes(statusOf(c).state),
+  );
   $("waHome").hidden = demo;
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-  document.title = "EPG · " + t("title");
+  document.title = "EPG, " + t("title");
   document.querySelectorAll(".lang").forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.lang === lang);
     btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang));
   });
-  $("pageTitle").textContent = t("title");
+  const texts = {
+    skip: "skip",
+    pageTitle: "title",
+    labelTotal: "total",
+    labelMobile: "mobile",
+    labelFixed: "fixed",
+    labelSaved: "saved",
+    labelSent: "sent",
+    introTitle: "introTitle",
+    introText: "intro",
+    limitations: "limitations",
+    waHome: "waHome",
+    resetFilters: "resetFilters",
+    files: "files",
+    export: "export",
+    backup: "backup",
+    restoreButton: "restore",
+    sound: sound ? "soundOn" : "soundOff",
+  };
+  for (const id in texts) $(id).textContent = t(texts[id]);
   $("pageSubtitle").textContent = t("subtitle").replace(
     "{count}",
     contacts.length,
   );
-  $("labelTotal").textContent = t("total");
-  $("labelMobile").textContent = t("mobile");
-  $("labelFixed").textContent = t("fixed");
-  $("labelSaved").textContent = t("saved");
-  $("labelSent").textContent = t("sent");
   $("statTotal").textContent = contacts.length;
-  $("statMobile").textContent = contacts.filter((c) => c.mobile).length;
-  $("statFixed").textContent = contacts.filter((c) => !c.mobile).length;
-  $("statSaved").textContent = contacts.filter((c) => directory[c.id]).length;
-  $("statSent").textContent = contacts.filter((c) =>
-    ["Envoyé (confirmé)", "Réponse positive"].includes(statusOf(c).state),
-  ).length;
-  $("introTitle").textContent = t("introTitle");
-  $("introText").textContent = t("intro");
-  $("limitations").textContent = t("limitations");
-  $("waHome").textContent = t("waHome");
-  $("resetFilters").textContent = t("resetFilters");
+  $("statMobile").textContent = count((c) => c.mobile);
+  $("statFixed").textContent = count((c) => !c.mobile);
+  $("statSaved").textContent = count((c) => directory[c.id]);
+  $("statSent").textContent = sent;
   $("resetFilters").disabled = !search && !sector && filter === "all";
   $("search").placeholder = t("search");
+  $("search").setAttribute("aria-label", t("search"));
   $("search").value = search;
-  $("sector").innerHTML =
-    '<option value="">' +
-    esc(t("allSectors")) +
-    "</option>" +
-    [...new Set(contacts.map((c) => c.sector))]
-      .map(
-        (s) =>
-          '<option value="' +
-          esc(s) +
-          '"' +
-          (sector === s ? " selected" : "") +
-          ">" +
-          esc(s) +
-          "</option>",
-      )
-      .join("");
-  $("filter").innerHTML = filterChoices
-    .map(
-      ([code, label]) =>
-        '<option value="' +
-        code +
-        '"' +
-        (filter === code ? " selected" : "") +
-        ">" +
-        esc(t(label)) +
-        "</option>",
-    )
-    .join("");
-  $("export").textContent = t("export");
-  $("backup").textContent = t("backup");
-  $("restoreButton").textContent = t("restore");
+  fill(
+    "sector",
+    [
+      ["", t("allSectors")],
+      ...[...new Set(contacts.map((c) => c.sector))].map((s) => [s, s]),
+    ],
+    sector,
+  );
+  $("sector").setAttribute("aria-label", t("allSectors"));
+  fill(
+    "filter",
+    filterChoices.map(([code, label]) => [code, t(label)]),
+    filter,
+  );
+  $("filter").setAttribute("aria-label", t("status"));
   $("footer").innerHTML =
     esc(t("footer")) +
-    '<br><a href="https://epg.ma/index.php" target="_blank" rel="noopener">École Polytechnique des Génies (EPG)</a>' +
-    (schoolPhones
-      ? ' · <span class="phones" dir="ltr">' + esc(schoolPhones) + "</span>"
-      : "");
-  const arr = visible();
+    ' <a href="https://epg.ma/index.php" target="_blank" rel="noopener">École Polytechnique des Génies (EPG)</a>' +
+    (schoolPhones ? ` <span class="phone">${esc(schoolPhones)}</span>` : "");
   if (arr.length && !arr.some((c) => c.id === selected)) selected = arr[0].id;
   $("panel").hidden = !arr.length;
   $("counter").textContent = arr.length + " " + t("results");
+  const shown = new Set(arr.map((c) => c.id));
+  $("wall").classList.toggle("many", contacts.length > 40);
+  $("wall").setAttribute(
+    "aria-label",
+    t("wall").replace("{sent}", sent).replace("{count}", contacts.length),
+  );
+  $("wall").innerHTML = contacts
+    .map((c) => {
+      const code = statusOf(c).state;
+      return `<i data-id="${c.id}" class="${kind(code)}${shown.has(c.id) ? "" : " out"}${c.id === selected && arr.length ? " now" : ""}${c.id === justSaved ? " landed" : ""}" title="${esc(c.name)}, ${esc(t(statusLabels[code] || "notContacted"))}"></i>`;
+    })
+    .join("");
   $("cards").innerHTML =
     arr
       .map((c) => {
-        const st = statusOf(c);
-        return (
-          '<article class="card ' +
-          (selected === c.id ? "current " : "") +
-          (!c.mobile ? "fixed" : "") +
-          '"><div><button type="button" class="card-title" data-select="' +
-          c.id +
-          '" aria-label="' +
-          esc(t("select")) +
-          " " +
-          esc(c.name) +
-          '">' +
-          esc(c.name) +
-          '</button><div class="category">' +
-          esc(c.sector) +
-          '</div><div class="details" dir="ltr" style="text-align:start;font-weight:700">' +
-          esc(c.contactName) +
-          '</div><div class="details"><span class="phone">' +
-          esc(c.phone) +
-          "</span> · " +
-          esc(c.address) +
-          '</div><div class="pills"><span class="pill ' +
-          (st.state === "Envoyé (confirmé)"
-            ? "good"
-            : st.state === "Lien ouvert"
-              ? "warn"
-              : "") +
-          '">' +
-          esc(t(statusLabels[st.state] || "notContacted")) +
-          '</span><span class="pill ' +
-          (directory[c.id] ? "good" : "") +
-          '">' +
-          esc(t(directory[c.id] ? "epgSaved" : "epgNotSaved")) +
-          "</span>" +
-          (!c.mobile
-            ? '<span class="pill warn">' + esc(t("fixedCaution")) + "</span>"
-            : "") +
-          '</div></div><button type="button" class="primary action" data-action="' +
-          c.id +
-          '">' +
-          esc(t("send")) +
-          "</button></article>"
-        );
+        const code = statusOf(c).state;
+        const facts = [
+          c.sector,
+          c.digits ? c.phone : "",
+          c.mobile ? "" : t("landline"),
+          directory[c.id] ? t("epgSaved") : "",
+        ].filter(Boolean);
+        return `<article class="card${selected === c.id ? " current" : ""}">${mark(code, c.id === justSaved)}<div><button type="button" class="card-title" data-select="${c.id}" aria-label="${esc(t("select"))} ${esc(c.name)}"${selected === c.id ? ' aria-current="true"' : ""}><bdi>${esc(c.name)}</bdi></button><div class="details"><bdi class="state">${esc(t(statusLabels[code] || "notContacted"))}</bdi>${facts.map((f) => `${lang === "ar" ? "، " : ", "}<bdi${f === c.phone ? ' dir="ltr"' : ""}>${esc(f)}</bdi>`).join("")}</div></div><button type="button" class="action" data-action="${c.id}" aria-label="${esc(t("send"))}, ${esc(c.name)}" title="${esc(t("send"))}">${plane}</button></article>`;
       })
-      .join("") || '<div class="empty">' + esc(t("notFound")) + "</div>";
+      .join("") || `<div class="empty">${esc(t("notFound"))}</div>`;
   if (arr.length) renderPanel();
+  justSaved = 0;
 }
 function renderPanel() {
   const c = contacts.find((c) => c.id === selected) || contacts[0],
-    st = statusOf(c);
-  $("panel").innerHTML =
-    "<h2>" +
-    esc(c.name) +
-    '</h2><div class="meta">' +
-    esc(c.sector) +
-    '<br><span class="phone">' +
-    esc(c.phone) +
-    "</span><br>" +
-    esc(c.address) +
-    (c.source
-      ? '<br><a href="' +
-        esc(c.source) +
-        '" target="_blank" rel="noopener">' +
-        esc(t("sourceLabel")) +
-        "</a>"
-      : "") +
-    "</div>" +
-    "<label>" +
-    esc(t("contactName")) +
-    '</label><div class="contactname" id="contactName">' +
-    esc(c.contactName) +
-    '</div><div class="panel-actions"><button type="button" class="pale sm" id="copyName">' +
-    esc(t("copyName")) +
-    "</button></div><small>" +
-    esc(t("renameHint")) +
-    "</small>" +
-    '<label for="message">' +
-    esc(t("msgTitle")) +
-    '</label><textarea id="message" dir="rtl" spellcheck="true">' +
-    esc(messageOf(c)) +
-    '</textarea><div class="panel-actions"><button type="button" class="pale sm" id="copyMsg">' +
-    esc(t("copy")) +
-    '</button><button type="button" class="outline sm" id="resetMsg">' +
-    esc(t("reset")) +
-    "</button></div>" +
-    '<label for="status">' +
-    esc(t("status")) +
-    '</label><select id="status">' +
-    statusCodes
-      .map(
-        (code) =>
-          '<option value="' +
-          esc(code) +
-          '"' +
-          (st.state === code ? " selected" : "") +
-          ">" +
-          esc(t(statusLabels[code])) +
-          "</option>",
-      )
-      .join("") +
-    "</select>" +
-    '<label for="notes">' +
-    esc(t("notes")) +
-    '</label><textarea id="notes" class="notes" placeholder="' +
-    esc(t("notesHint")) +
-    '">' +
-    esc(st.note || "") +
-    '</textarea><div class="panel-actions"><button type="button" class="secondary sm" id="saveFollowUp">' +
-    esc(t("record")) +
-    "</button></div><small>" +
-    esc(t("panelHint")) +
-    "</small>";
+    st = statusOf(c),
+    edit = pending[c.id] || st;
+  const place = [c.sector, c.address].filter(Boolean).map(esc).join("<br>");
+  $("panel").innerHTML = `
+<div class="who">
+  <button type="button" class="quiet" id="back"><span aria-hidden="true">${lang === "ar" ? "→" : "←"}</span> ${esc(t("back"))}</button>
+  <h2><bdi>${esc(c.name)}</bdi></h2>
+  <div class="meta">${place}${c.digits ? `<br><span class="phone">${esc(c.phone)}</span>` : ""}${c.source ? `<br><a href="${esc(c.source)}" target="_blank" rel="noopener">${esc(t("sourceLabel"))}</a>` : ""}${c.mobile ? "" : `<div class="caution">${esc(t("fixedCaution"))}</div>`}</div>
+</div>
+<div class="chat">
+  <div class="saveas">
+    <span class="label">${esc(t("contactName"))}</span>
+    <button type="button" class="quiet" id="copyName">${esc(t("copyName"))}</button>
+    <div class="contactname" id="contactName">${esc(c.contactName)}</div>
+  </div>
+  <label for="message">${esc(t("msgTitle"))}</label>
+  <div class="bubble">
+    <textarea id="message" lang="ar" dir="rtl" spellcheck="true">${esc(messageOf(c))}</textarea>
+    <div class="receipt">${esc(t(statusLabels[st.state] || "notContacted"))} ${mark(st.state, c.id === justSaved)}</div>
+  </div>
+  <div class="panel-actions">
+    <button type="button" class="quiet" id="copyMsg">${esc(t("copy"))}</button>
+    <button type="button" class="quiet" id="resetMsg"${c.id in drafts ? "" : " disabled"}>${esc(t("reset"))}</button>
+    ${demo ? "" : `<button type="button" class="primary" data-action="${c.id}">${plane}${esc(t("send"))}</button>`}
+  </div>
+  <small>${esc(t("panelHint"))}</small>
+</div>
+<div class="follow">
+  <label for="notes">${esc(t("notes"))}</label>
+  <textarea id="notes" class="notes" dir="auto" placeholder="${esc(t("notesHint"))}">${esc(edit.note || "")}</textarea>
+  <small>${esc(t("renameHint"))}</small>
+</div>
+<div class="keep">
+  <label for="status"><span>${esc(t("status"))}</span> <span class="unsaved" id="unsaved" role="status">${pending[c.id] ? esc(t("unsaved")) : ""}</span></label>
+  <select id="status"></select>
+  <div class="panel-actions">
+    <button type="button" class="primary" id="saveFollowUp">${esc(t("record"))}</button>
+    <button type="button" id="saveNext">${esc(t("saveNext"))}</button>
+  </div>
+</div>`;
+  fill(
+    "status",
+    statusCodes.map((code) => [code, t(statusLabels[code])]),
+    edit.state,
+  );
+  $("back").addEventListener("click", () => history.back());
+  const box = $("message");
+  // Browsers without field-sizing get the same growing bubble.
+  const grow = () => {
+    if (window.CSS?.supports?.("field-sizing", "content")) return;
+    box.style.height = "auto";
+    box.style.height = box.scrollHeight + "px";
+  };
+  grow();
   $("copyName").addEventListener("click", async () => {
     try {
       await navigator.clipboard.writeText(c.contactName);
@@ -704,20 +804,20 @@ function renderPanel() {
       }
     }
   });
-  $("message").addEventListener("input", () => {
-    drafts[c.id] = $("message").value;
+  box.addEventListener("input", () => {
+    drafts[c.id] = box.value;
+    $("resetMsg").disabled = false;
+    grow();
     persist();
   });
   $("copyMsg").addEventListener("click", async () => {
-    const value = $("message").value;
     try {
-      await navigator.clipboard.writeText(value);
+      await navigator.clipboard.writeText(box.value);
       toast(t("toastCopied"));
     } catch (e) {
       try {
-        const ta = $("message");
-        ta.focus();
-        ta.select();
+        box.focus();
+        box.select();
         document.execCommand("copy");
         toast(t("toastCopied"));
       } catch (err) {
@@ -726,13 +826,23 @@ function renderPanel() {
     }
   });
   $("resetMsg").addEventListener("click", () => {
-    if (confirm(t("confirmReset"))) {
-      delete drafts[c.id];
+    const before = drafts[c.id];
+    delete drafts[c.id];
+    persist();
+    renderPanel();
+    toast(t("resetDone"), () => {
+      drafts[c.id] = before;
       persist();
       renderPanel();
-    }
+    });
   });
-  $("saveFollowUp").addEventListener("click", () => {
+  const keep = () => {
+    pending[c.id] = { state: $("status").value, note: $("notes").value };
+    $("unsaved").textContent = t("unsaved");
+  };
+  $("status").addEventListener("change", keep);
+  $("notes").addEventListener("input", keep);
+  const save = () => {
     const status = $("status").value;
     state[c.id] = {
       state: status,
@@ -740,8 +850,31 @@ function renderPanel() {
         status === "À contacter" ? "" : new Date().toISOString().slice(0, 10),
       note: $("notes").value,
     };
+    delete pending[c.id];
+    if (status !== st.state) {
+      justSaved = c.id;
+      clicks(kind(status) === "opened" ? 1 : 2);
+    }
     persist();
+  };
+  $("saveFollowUp").addEventListener("click", () => {
+    save();
     renderAll();
+    toast(t("toastSaved"));
+  });
+  $("saveNext").addEventListener("click", () => {
+    const before = visible().map((x) => x.id);
+    const after = before.slice(before.indexOf(c.id) + 1);
+    save();
+    const left = visible().map((x) => x.id);
+    const next =
+      after.find(
+        (id) => left.includes(id) && statusOf({ id }).state === "À contacter",
+      ) ?? after.find((id) => left.includes(id));
+    if (next) selected = next;
+    renderAll();
+    if (narrow.matches) scrollTo(0, 0);
+    $("panel").scrollTop = 0;
     toast(t("toastSaved"));
   });
 }
@@ -822,18 +955,52 @@ document
   .forEach((b) =>
     b.addEventListener("click", () => setLanguage(b.dataset.lang)),
   );
-$("cards").addEventListener("click", (e) => {
-  const action = e.target.closest("button[data-action]");
-  if (action) {
-    const c = contacts.find((c) => c.id === Number(action.dataset.action));
-    if (c) openedMessage(c);
-    return;
-  }
-  const sel = e.target.closest("button[data-select]");
-  if (sel) {
-    selected = Number(sel.dataset.select);
-    renderAll();
-  }
+for (const box of [$("cards"), $("panel")])
+  box.addEventListener("click", (e) => {
+    const action = e.target.closest("button[data-action]");
+    const sel = e.target.closest("button[data-select]");
+    if (action) {
+      const c = contacts.find((c) => c.id === Number(action.dataset.action));
+      if (c) openedMessage(c);
+    } else if (sel) choose(Number(sel.dataset.select));
+  });
+$("cards").addEventListener("keydown", (e) => {
+  const way = { ArrowDown: 1, ArrowUp: -1 }[e.key];
+  const all = [...document.querySelectorAll("[data-select]")];
+  const next = all[all.indexOf(e.target) + way];
+  if (!way || !all.includes(e.target) || !next) return;
+  e.preventDefault();
+  if (narrow.matches) next.focus();
+  else choose(Number(next.dataset.select));
+});
+$("wall").addEventListener("click", (e) => {
+  const id = Number(e.target.dataset?.id);
+  if (id && visible().some((c) => c.id === id)) choose(id);
+});
+window.addEventListener("popstate", () => {
+  if (!document.body.classList.contains("reading")) return;
+  document.body.classList.remove("reading");
+  scrollTo(0, listScroll);
+  document.querySelector(`[data-select="${selected}"]`)?.focus({
+    preventScroll: true,
+  });
+});
+// The panel ends where the window ends, so its save buttons are always in view.
+const fit = () => {
+  const top = $("panel").parentElement.getBoundingClientRect().top + 20;
+  $("panel").style.maxHeight =
+    Math.max(420, innerHeight - Math.max(16, top) - 16) + "px";
+};
+addEventListener("scroll", fit, { passive: true });
+addEventListener("resize", fit);
+$("files").addEventListener("click", () => {
+  const open = $("fileTools").classList.toggle("open");
+  $("files").setAttribute("aria-expanded", String(open));
+});
+$("sound").addEventListener("click", () => {
+  sound = !sound;
+  $("sound").textContent = t(sound ? "soundOn" : "soundOff");
+  if (sound) clicks(2);
 });
 $("search").addEventListener("input", (e) => {
   search = e.target.value;
@@ -875,6 +1042,7 @@ $("restoreFile").addEventListener("change", async (e) => {
       state = d.state || {};
       directory = d.directory || {};
       drafts = d.drafts || {};
+      for (const id in pending) delete pending[id];
       migrateSavedNames();
       persist();
       renderAll();
@@ -885,4 +1053,7 @@ $("restoreFile").addEventListener("change", async (e) => {
   }
   e.target.value = "";
 });
+$("notice").open = !narrow.matches;
 renderAll();
+fit();
+document.fonts?.ready.then(fit);

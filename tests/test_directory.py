@@ -33,6 +33,8 @@ class DirectoryTests(unittest.TestCase):
                          (ROOT / EXT / "contact-saver.js").read_bytes())
         self.assertIn(fixture()["digits"], (result / EXT / "contacts.js").read_text())
         self.assertIn('"id": 42', (result / "directory.js").read_text())
+        for font in (ROOT / "fonts").iterdir():
+            self.assertEqual((result / "fonts" / font.name).read_bytes(), font.read_bytes())
 
     def test_html_preserves_ids(self):
         path = self.base / "test.html"
